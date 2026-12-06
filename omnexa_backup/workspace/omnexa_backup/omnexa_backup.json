@@ -69,7 +69,7 @@
   {
    "color": "Blue",
    "doc_view": "Form",
-   "icon": "setting",
+   "icon": "es-line-settings",
    "label": "Backup policy",
    "link_to": "Omnexa Backup Policy",
    "type": "DocType"
